@@ -2,7 +2,7 @@
 	"$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
 	"UUID": "com.zv-claude-streamdeck",
 	"Name": "Claude Deck",
-	"Version": "0.1.0.0",
+	"Version": "0.2.0.0",
 	"Author": "Zeviper",
 	"Description": "Tableau de bord des sessions Claude Code : état de chaque session, besoin de toi, raccourcis.",
 	"Icon": "imgs/plugin/marketplace",
@@ -37,6 +37,22 @@
 				{
 					"Image": "imgs/actions/session/key",
 					"TitleAlignment": "middle",
+					"FontSize": 12
+				}
+			]
+		},
+		{
+			"Name": "Dictée Claude",
+			"UUID": "com.zv-claude-streamdeck.dictation",
+			"Icon": "imgs/actions/dictation/icon",
+			"Tooltip": "Appui : démarrer ou arrêter la dictée. Appui long : envoyer le message. Claude doit être au premier plan.",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/dictation/key",
+					"TitleAlignment": "bottom",
 					"FontSize": 12
 				}
 			]

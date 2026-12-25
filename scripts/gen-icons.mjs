@@ -43,6 +43,29 @@ const MONO_PAL = { ".": null, w: "#FFFFFF" };
 // Fond de touche : cadre et fond seuls, le titre s'affiche par-dessus.
 const KEY = PROMPT.map((row, y) => (y === 0 || y === 15 ? row : "f" + "b".repeat(14) + "f"));
 
+// Micro, sur la même grille.
+// prettier-ignore
+const MIC = [
+	"................",
+	"......oooo......",
+	".....oooooo.....",
+	".....oooooo.....",
+	".....oooooo.....",
+	"...c.oooooo.c...",
+	"...c.oooooo.c...",
+	"...c..oooo..c...",
+	"....c......c....",
+	".....cccccc.....",
+	".......cc.......",
+	".....cccccc.....",
+	"................",
+	"................",
+	"................",
+	"................",
+];
+const MIC_KEY = KEY.map((row, y) => [...row].map((ch, x) => (MIC[y][x] === "." ? ch : MIC[y][x])).join(""));
+const MIC_MONO = MIC.map((row) => row.replace(/[oc]/g, "w"));
+
 function svg(grid, pal, size) {
 	const n = grid.length;
 	let rects = "";
@@ -114,3 +137,5 @@ out("plugin/marketplace@2x.png", png(PROMPT, PAL, 512));
 out("plugin/category-icon.svg", svg(MONO, MONO_PAL, 28));
 out("actions/session/icon.svg", svg(MONO, MONO_PAL, 20));
 out("actions/session/key.svg", svg(KEY, PAL, 144));
+out("actions/dictation/icon.svg", svg(MIC_MONO, MONO_PAL, 20));
+out("actions/dictation/key.svg", svg(MIC_KEY, PAL, 144));

@@ -62,6 +62,16 @@ node "$env:APPDATA\Elgato\StreamDeck\Plugins\com.zv-claude-streamdeck.sdPlugin\b
 
 (`install [--port N]`, `status`, et `--settings chemin` pour un autre fichier.)
 
+## Dictée Claude (0.2)
+
+Glisse l'action **Dictée Claude** sur une touche.
+
+- **Appui** : démarre la dictée ; nouvel appui : l'arrête (`Ctrl+D`).
+- **Appui long** (0,5 s) : envoie le message (`Entrée`).
+
+La fenêtre Claude doit être **au premier plan** et le raccourci de dictée de Claude réglé sur `Ctrl+D`,
+sans « maintenir pour enregistrer ». Pas encore testé sur Windows.
+
 ## États affichés
 
 | Touche | État | Déclenché par |

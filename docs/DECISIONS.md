@@ -13,6 +13,7 @@ Instantané au 2026-10-15 du document « options retenues » et de la discussion
 | Construction | Plugin construit de zéro, pas de fork |
 | Priorités | Les trois à égalité : où Claude a besoin de lui, consommation, raccourcis |
 | Push-to-talk | Dictée de l'OS (Win+H) : la touche ouvre l'overlay Claude puis lance la dictée ; le texte arrive dans l'overlay. whisper.cpp local reste une option v5 |
+| Dictée dans la discussion (0.2, 2026-12-25) | Action « Dictée Claude » : `Ctrl+D` à l'appui, `Entrée` à l'appui long, envoyés par PowerShell à la fenêtre active. Le fonctionnement avec Claude en arrière-plan (piste : UI Automation) reste à tester. Ne remplace pas le push-to-talk prévu en C4 |
 | Overlay | Touche qui envoie le raccourci global d'ouverture rapide de l'app Claude desktop. Combo exact inconnu → champ saisissable dans l'inspecteur de propriétés |
 | Style | Thème Claude / Claude Code en pixel art, sprites originaux, pas de logos officiels |
 | Approche | Roadmap par versions : v1 = tout ce qui est faisable sans difficulté, v2 à v5 = blocs plus complexes |

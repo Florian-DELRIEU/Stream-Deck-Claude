@@ -1,5 +1,6 @@
 import streamDeck from "@elgato/streamdeck";
 
+import { DictationAction } from "./actions/dictation";
 import { SessionAction } from "./actions/session";
 import { DEFAULT_PORT } from "./config";
 import { PluginState } from "./plugin-state";
@@ -15,6 +16,8 @@ const port = Number(process.env.CLAUDE_STREAMDECK_PORT) || DEFAULT_PORT;
 const sessions = new SessionManager();
 const state = new PluginState(port);
 streamDeck.actions.registerAction(new SessionAction(sessions, state));
+
+streamDeck.actions.registerAction(new DictationAction());
 
 const server = new HookServer({
 	port,

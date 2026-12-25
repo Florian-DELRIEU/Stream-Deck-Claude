@@ -1,6 +1,6 @@
 {
   "name": "stream-deck-claude",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "description": "Plugin Stream Deck : tableau de bord physique des sessions Claude Code (états, besoin de toi, raccourcis).",
   "type": "module",
